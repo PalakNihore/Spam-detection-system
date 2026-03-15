@@ -1,0 +1,7 @@
+call_frequency,unique_receivers,spam_reports,avg_call_duration,spam_label
+100,90,30,5,1
+10,5,0,120,0
+80,60,20,10,1
+5,2,0,200,0
+120,110,50,3,1
+15,8,1,150,0
